@@ -1,0 +1,203 @@
+/*
+Theme Name: Avada Child
+Description: Child theme for Avada theme
+Author: ThemeFusion
+Author URI: https://theme-fusion.com
+Template: Avada
+Version: 1.0.0
+Text Domain:  Avada
+*/
+
+.fusion-header-v2 .fusion-header, 
+.fusion-header-v3 .fusion-header, 
+.fusion-header-v4 .fusion-header, 
+.fusion-header-v5 .fusion-header {
+   /* border-bottom-color: transparent;*/ border:none !important;
+}
+
+.fusion-header-v5 .fusion-header,
+.fusion-secondary-main-menu{border:none;}
+
+.fusion-main-menu > ul > li > a:hover,
+.fusion-main-menu .current-menu-ancestor > a, 
+.fusion-main-menu .current-menu-item > a, 
+.fusion-main-menu .current-menu-parent > a, 
+.fusion-main-menu .current_page_item > a{border-color: #ff0000 !important;}
+
+.fusion-header .fusion-main-menu{padding: 10px 0;}
+.fusion-header.fusion-sticky-shadow .fusion-main-menu{padding: 0;}
+.fusion-main-menu .fusion-main-menu-search .fusion-custom-menu-item-contents{border-color: transparent !important;}
+
+
+/* Footer */
+.fusion-footer-widget-area ul li{ border-color: transparent !important;padding: 0 !important; }
+.fusion-footer-widget-area ul li a{font-size:14px;}
+.fusion-footer-widget-area .widget_nav_menu ul ul li a{padding-top: 0;}
+.fusion-footer-widget-area a:hover, 
+.fusion-footer-widget-area ul li a:hover,
+#wrapper .fusion-widget-area .current-menu-item > a{color:#fff !important;}
+.fusion-woo-social-share-text{font-size:14px;}
+#business-disclaimer .fusion-footer-widget-area {background-color: #111111; border:none;}
+.fusion-footer ul.sub-menu li a:before {
+    font-family: 'FontAwesome';
+    content: '\f178';
+    margin: 0 5px 0 -20px;
+    color: #ccc;
+    display: inline-block;
+}
+
+
+/* Custom Style */
+.sami-white { background-color: rgba(255,255,255,0.8) !important;}
+.sami-white .reading-box{background-color:transparent !important;}
+.grey-box{background-color:#E6E6E6 !important;}
+.theme-red{background-color:#e10707 !important;}
+
+#business-disclaimer{font-size: 11px; line-height: 140%; font-family:Verdana, Geneva, sans-serif;}
+
+.description{font-size:14px; color:#999; display:inline-block; }
+
+
+/* Product Page */
+.product .images {width: 300px !important; }
+.product .summary.entry-summary { margin-left: 330px !important;}
+
+/* Form Style */
+/*Contact form 7 */
+
+.wpcf7-form .wpcf7-text, 
+.wpcf7-form .wpcf7-quiz, 
+.wpcf7-form .wpcf7-number, 
+.wpcf7-form .wpcf7-captchar, 
+.wpcf7-form .wpcf7-date,
+.wpcf7-form textarea,
+.input-text, input[type="text"], 
+#tribe-bar-form input[type=text]{border: 2px solid #d2d2d2; font-size: 15px; }
+
+.select2-container .select2-choice, select{border: 2px solid #d2d2d2; font-size: 15px;}
+.avada-select .select2-container .select2-choice .select2-arrow, 
+.avada-select .select2-container .select2-choice2 .select2-arrow{border-left: 2px solid #d2d2d2 !important;}
+select{width:100%; padding:8px 15px; box-sizing:border-box;}
+
+
+.fusion-accordian .panel-title, 
+.fusion-sharing-box h4, 
+.fusion-tabs .nav-tabs > li .fusion-tab-heading,
+.fusion-widget-area .fusion-accordian .panel-title{font-size: 15px !important; line-height: normal !important;}
+
+.errmsg,.required {color: red;}
+
+
+#red-boxes.fusion-content-boxes .content-container .fusion-read-more {background-color: #e10707;border: 1px solid #d60707;color: #202020;}
+#red-boxes.fusion-content-boxes .content-container .fusion-read-more:hover{color: #FFF;}
+#red-boxes.fusion-content-boxes .fusion-column{border-color: #d60707;}
+#red-boxes.fusion-content-boxes .content-wrapper-background{background-color: rgb(232, 7, 7); color: #fff;}
+#red-boxes.fusion-content-boxes .fusion-content-box-hover .fusion-read-more:hover,
+#red-boxes.fusion-content-boxes .fusion-read-more:hover:after{color: #000 !important;}
+
+/* woocommerce */
+p.note{font-size:11px; line-height:normal;}
+#cif_agree_field label { font-size: 15px; line-height: 150%;}
+.sample-pickup-lbl label{width:90%; float: left;}
+.sample-pickup-lbl input[type="radio"]{clear: both; display: block; float: left; margin-top: 3px; margin-left: 0; margin-right: 10px;}
+.woocommerce .woocommerce-message a.button.wc-forward { display:none!important;}
+form.checkout label{font-size: 15px; line-height: 1.3;}
+.cif_form_fields label{font-size: 15px;}
+.cif_form_fields h2 {
+    margin-top: 1.1em;
+    margin-bottom: 12px;
+    clear: both;
+font-size: 21px !important;
+}
+.woocommerce .checkout h3{font-size: 21px !important;}
+.cif_form_fields h2:first-child{margin-top: 0px;}
+.cif_form_fields {
+    border: 1px solid #e0dede;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+form.checkout .fusion-one-half{  float: left;  width: 48%; margin-right: 4%;}
+form.checkout .fusion-one-third{  float: left;  width: 30.6666%; margin-right: 4%;}
+form.checkout .last {  margin-right: 0%;}
+form.checkout .first{clear:both !important;}
+#cif_pupil_size_field > label:first-child {
+    display: block;
+}
+#cif_pupil_size_field label {
+    width: 90%;
+}
+.checkout .input-text {border-width: 2px;}
+
+.checkout .shop_table tfoot th { width: 60%;}
+.woocommerce-checkout .avada-myaccount-user .username,
+.woocommerce-checkout .avada-myaccount-user .view-cart{display:none;}
+.woocommerce-account .avada-myaccount-user .view-cart{display:none;}
+.woocommerce-checkout .avada-myaccount-user > span{padding: 10px;border-right: none !important;}
+.woocommerce-checkout .avada-myaccount-user,
+.woocommerce-account .avada-myaccount-user {margin-bottom: 20px !important;}
+.tdt_separator { margin: 30px 0;  border: 2px solid #999;}
+
+.woocommerce-checkout .woocommerce-info { margin-bottom: 0; padding-bottom: 0 !important; padding-top: 0 !important;  border: none !important;}
+#ship-to-different-address label{padding-bottom: 12px; font-size: 21px;}
+#fedex-billing-info h3 { font-size: 21px !important; line-height: 25px;}
+#ship-to-different-address{border-bottom: none; margin-bottom: 10px;}
+#ship-to-different-address-note{font-size: 15px !important; color: #999; line-height: 1.67; clear: both;  display: block;
+    font-family: Roboto, Arial, Helvetica, sans-serif; font-weight: 400;border-top: 1px solid #e0dede; padding-top: 5px;}
+.fusion-main-menu .fusion-main-menu-cart a{padding-left: 10px;
+    padding-right: 10px;}
+
+#private-page-link { margin-bottom: 5px;}
+.cif-details-box table tr{border-bottom: 1px solid #f2f2f2;}
+.cif-details-box table th { vertical-align: top;}
+.cif-details-box table td { vertical-align: bottom;}
+#cif_pupil_size_field input[type=radio],
+#cif_pupil_size_field .input-radio{-webkit-appearance: radio; -moz-appearance: radio; appearance: radio;}
+
+.woocommerce-MyAccount-orders.shop_table,
+.my_account_orders .order-number a {font-size: 14px !important;}
+#fedex_pickup_info_country_field {  visibility: hidden;  height: 0;}/*to hide the field from visitor*/
+abbr[title] {
+    border-bottom: none;
+}
+abbr {
+    border-bottom: none;
+    text-decoration: none;
+}
+#comment-input .placeholder, #comment-input input, #comment-textarea .placeholder, #comment-textarea textarea, #wrapper .search-table .search-field input, .avada-select .select2-container .select2-choice, .avada-select .select2-container .select2-choice2, .avada-select-parent select, .chzn-container .chzn-drop, .chzn-container-single .chzn-single, .comment-form-comment textarea, .input-text, .main-nav-search-form input, .post-password-form .password, .search-page-search-form input, .wpcf7-captchar, .wpcf7-form .wpcf7-date, .wpcf7-form .wpcf7-number, .wpcf7-form .wpcf7-quiz, .wpcf7-form .wpcf7-select, .wpcf7-form .wpcf7-text, .wpcf7-form textarea, .wpcf7-select-parent .select-arrow, input.s, input.s .placeholder, input[type="text"], select, textarea {
+    color: #636363 !important;
+}
+/* ----------- iPhone 5 and 5S ----------- */
+
+/* Portrait and Landscape */
+@media only screen 
+  and (min-device-width: 320px) 
+  and (max-device-width: 568px)
+   {
+
+ 	/* styles for mobile browsers smaller than 480px; (iPhone) */
+	   
+	form.checkout #cif_parent_first_name_field, 
+	form.checkout #cif_parent_middle_name_field,
+	form.checkout #cif_parent_last_name_field,
+	form.checkout #cif_age_of_subject_field {
+		float: none;
+		width: 100%;
+	}
+}
+
+.tdt-right .woocommerce-info{
+    float: right;
+    margin-bottom: 20px;
+}
+
+.tdt-right .login{
+    padding: 20px;
+    border: 1px solid #e0dede; 
+    clear: both;
+}
+
+.woocommerce-checkout .woocommerce-message, 
+.woocommerce-checkout .avada-myaccount-user, 
+.woocommerce-checkout .avada-myaccount-user .avada-myaccount-user-column{
+    border:none;
+}

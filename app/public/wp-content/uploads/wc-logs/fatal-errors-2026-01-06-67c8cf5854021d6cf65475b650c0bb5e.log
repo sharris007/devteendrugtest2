@@ -1,0 +1,18 @@
+2026-01-06T15:25:41+00:00 CRITICAL Uncaught Error: Call to a member function get_cart() on null in /nas/content/live/teendrugtest/wp-content/themes/Avada-Child-Theme/functions.php:52
+Stack trace:
+#0 /nas/content/live/teendrugtest/wp-includes/class-wp-hook.php(326): woo_archive_custom_cart_button_text('Add to cart')
+#1 /nas/content/live/teendrugtest/wp-includes/plugin.php(205): WP_Hook->apply_filters('Add to cart', Array)
+#2 /nas/content/live/teendrugtest/wp-content/plugins/woocommerce/includes/class-wc-product-simple.php(62): apply_filters('woocommerce_pro...', 'Add to cart', Object(WC_Product_Simple))
+#3 /nas/content/live/teendrugtest/wp-content/plugins/woocommerce/packages/woocommerce-blocks/src/StoreApi/Schemas/V1/ProductSchema.php(477): WC_Product_Simple->add_to_cart_text()
+#4 /nas/content/live/teendrugtest/wp-content/plugins/woocommerce/packages/woocommerce-blocks/src/StoreApi/Routes/V1/Products.php(67): Automattic\WooCommerce\StoreApi\Schemas\V1\ProductSchema->get_item_response(Object(WC_Product_Simple))
+#5 /nas/content/live/teendrugtest in /nas/content/live/teendrugtest/wp-content/themes/Avada-Child-Theme/functions.php on line 52
+
+2026-01-06T15:25:41+00:00 CRITICAL Uncaught Error: Call to a member function get_cart() on null in /nas/content/live/teendrugtest/wp-content/themes/Avada-Child-Theme/functions.php:52
+Stack trace:
+#0 /nas/content/live/teendrugtest/wp-includes/class-wp-hook.php(326): woo_archive_custom_cart_button_text('Add to cart')
+#1 /nas/content/live/teendrugtest/wp-includes/plugin.php(205): WP_Hook->apply_filters('Add to cart', Array)
+#2 /nas/content/live/teendrugtest/wp-content/plugins/woocommerce/includes/class-wc-product-simple.php(62): apply_filters('woocommerce_pro...', 'Add to cart', Object(WC_Product_Simple))
+#3 /nas/content/live/teendrugtest/wp-content/plugins/woocommerce/packages/woocommerce-blocks/src/StoreApi/Schemas/V1/ProductSchema.php(477): WC_Product_Simple->add_to_cart_text()
+#4 /nas/content/live/teendrugtest/wp-content/plugins/woocommerce/packages/woocommerce-blocks/src/StoreApi/Routes/V1/Products.php(67): Automattic\WooCommerce\StoreApi\Schemas\V1\ProductSchema->get_item_response(Object(WC_Product_Simple))
+#5 /nas/content/live/teendrugtest in /nas/content/live/teendrugtest/wp-content/themes/Avada-Child-Theme/functions.php on line 52
+

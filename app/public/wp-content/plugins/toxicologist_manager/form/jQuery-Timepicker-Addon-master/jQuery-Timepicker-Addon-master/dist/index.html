@@ -1,0 +1,196 @@
+<!--http://trentrichardson.com/examples/timepicker/-->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		<title>Adding a Timepicker to jQuery UI Datepicker</title>
+		<meta name="Description" content="jQuery Timepicker Addon.  Add a timepicker to your jQuery UI Datepicker.  With options to show only time, format time, and much more." />
+		<meta name="Keywords" content="jQuery, UI, datepicker, timepicker, datetime, time, format" />
+
+		<!--<style type="text/css">
+			body,img,p,h1,h2,h3,h4,h5,h6,form,table,td,ul,ol,li,dl,dt,dd,pre,blockquote,fieldset,label{
+				margin:0;
+				padding:0;
+				border:0;
+			}
+			body{ background-color: #777; border-top: solid 10px #7b94b2; font: 90% Arial, Helvetica, sans-serif; padding: 20px; }
+			h1,h2,h3{ margin: 10px 0; }
+			h1{}
+			h2{ color: #f66; }
+			h3{ color: #6b84a2; }
+			p{ margin: 10px 0; }
+			a{ color: #7b94b2; }
+			ul,ol{ margin: 10px 0 10px 40px; }
+			li{ margin: 4px 0; }
+			dl.defs{ margin: 10px 0 10px 40px; }
+			dl.defs dt{ font-weight: bold; line-height: 20px; margin: 10px 0 0 0; }
+			dl.defs dd{ margin: -20px 0 10px 160px; padding-bottom: 10px; border-bottom: solid 1px #eee;}
+			pre{ font-size: 12px; line-height: 16px; padding: 5px 5px 5px 10px; margin: 10px 0; background-color: #e4f4d4; border-left: solid 5px #9EC45F; overflow: auto; tab-size: 4; -moz-tab-size: 4; -o-tab-size: 4; -webkit-tab-size: 4; }
+
+			.wrapper{ background-color: #ffffff; width: 800px; border: solid 1px #eeeeee; padding: 20px; margin: 0 auto; }
+			#tabs{ margin: 20px -20px; border: none; }
+			#tabs, #ui-datepicker-div, .ui-datepicker{ font-size: 85%; }
+			.clear{ clear: both; }
+
+			.example-container{ background-color: #f4f4f4; border-bottom: solid 2px #777777; margin: 0 0 20px 40px; padding: 20px; }
+			.example-container input{ border: solid 1px #aaa; padding: 4px; width: 175px; }
+			.ebook{}
+			.ebook img.ebookimg{ float: left; margin: 0 15px 15px 0; width: 100px; }
+			.ebook .buyp a iframe{ margin-bottom: -5px; }
+		</style>-->
+
+		<link rel="stylesheet" media="all" type="text/css" href="http://code.jquery.com/ui/1.11.0/themes/smoothness/jquery-ui.css" />
+		<link rel="stylesheet" media="all" type="text/css" href="jquery-ui-timepicker-addon.css" />
+
+	</head>
+	<body>
+
+		<p>Timepicker also includes some shortcut methods for ranges:</p>
+		<div>
+	 		<!--<input type="text" class="datepicker" name="range_example_2_start" id="range_example_2_start" value="" /> 
+	 		<input type="text" class="datepicker" name="range_example_2_end" id="range_example_2_end" value="" />-->
+		</div>					
+
+<fieldset><legend>Consult Timeslot 1: </legend>
+    <div class="form-group">
+        <input type="text" class="datepicker" name="timeslot_1range_start" id="timeslot_1range_start" value="" />
+        <input type="text" class="datepicker" name="timeslot_1range_end" id="timeslot_1range_end" value="" />
+    </div>
+    <div class="form-group">
+            <label for="length_of_call">Contact Phone #</label>
+            <input type="text" class="form-control" name="timeslot_1_contact" id="timeslot_1_contact" placeholder="Contact Phone #">
+    </div>
+</fieldset>
+<fieldset><legend>Consult Timeslot 2: </legend>
+    <div class="form-group">
+        <input type="text" class="datepicker" name="timeslot_2range_start" id="timeslot_2range_start" value="" />
+        <input type="text" class="datepicker" name="timeslot_2range_end" id="timeslot_2range_end" value="" />
+    </div>
+    <div class="form-group">
+            <label for="length_of_call">Contact Phone #</label>
+            <input type="text" class="form-control" name="timeslot_2_contact" id="timeslot_2_contact" placeholder="Contact Phone #">
+    </div>
+</fieldset>
+<fieldset><legend>Consult Timeslot 2: </legend>
+    <div class="form-group">
+        <input type="text" class="datepicker" name="timeslot_3range_start" id="timeslot_3range_start" value="" />
+        <input type="text" class="datepicker" name="timeslot_3range_end" id="timeslot_3range_end" value="" />
+    </div>
+    <div class="form-group">
+            <label for="length_of_call">Contact Phone #</label>
+            <input type="text" class="form-control" name="timeslot_3_contact" id="timeslot_3_contact" placeholder="Contact Phone #">
+    </div>
+</fieldset>
+
+<a href="#" style="padding: 13px 29px; line-height: 17px;font-size: 14px; background: #e80707; color: #ffffff;">Yes, I am interested</a>
+		<script type="text/javascript" src="http://code.jquery.com/jquery-1.11.1.min.js"></script>
+		<script type="text/javascript" src="http://code.jquery.com/ui/1.11.0/jquery-ui.min.js"></script>
+		<script type="text/javascript" src="jquery-ui-timepicker-addon.js"></script>
+		<script type="text/javascript" src="i18n/jquery-ui-timepicker-addon-i18n.min.js"></script>
+		<script type="text/javascript" src="jquery-ui-sliderAccess.js"></script>
+
+		<script type="text/javascript">
+			
+		$(function(){
+						
+			var Timeslot_1_start = $('#timeslot_1range_start');
+			var Timeslot_1_end = $('#timeslot_1range_end');
+			
+			var Timeslot_2_start = $('#timeslot_2range_start');
+			var Timeslot_2_end = $('#timeslot_2range_end');
+			
+			var Timeslot_3_start = $('#timeslot_3range_start');
+			var Timeslot_3_end = $('#timeslot_3range_end');
+			
+			$.timepicker.datetimeRange(
+				Timeslot_1_start,
+				Timeslot_1_end,
+				{
+					minInterval: (2000*60*60), // 1hr
+					dateFormat: 'dd M yy', 
+					//timeFormat: 'HH:mm',
+					//timeFormat: "hh:mm tt",
+					timeFormat: 'HH:mm z',
+					timezoneList: [ 
+									{ value: -300, label: 'Eastern'}, 
+									{ value: -360, label: 'Central' }, 
+									{ value: -420, label: 'Mountain' }, 
+									{ value: -480, label: 'Pacific' } 
+								],
+					/*controlType: 'select',
+					oneLine: true,*/
+					start: {}, // start picker options
+					end: {}, // end picker options	
+					addSliderAccess: true,
+					sliderAccessArgs: { touchonly: false },
+					hourMin: 8,
+					hourMax: 16,
+					minDate: 1, 
+					maxDate: "+2d",
+				}
+			);
+			
+			$.timepicker.datetimeRange(
+				
+				Timeslot_2_start,
+				Timeslot_2_end,
+				{
+					minInterval: (2000*60*60), // 1hr
+					dateFormat: 'dd M yy', 
+					//timeFormat: 'HH:mm',
+					//timeFormat: "hh:mm tt",
+					timeFormat: 'HH:mm z',
+					timezoneList: [ 
+									{ value: -300, label: 'Eastern'}, 
+									{ value: -360, label: 'Central' }, 
+									{ value: -420, label: 'Mountain' }, 
+									{ value: -480, label: 'Pacific' } 
+								],
+					/*controlType: 'select',
+					oneLine: true,*/
+					start: {}, // start picker options
+					end: {}, // end picker options	
+					addSliderAccess: true,
+					sliderAccessArgs: { touchonly: false },
+					hourMin: 8,
+					hourMax: 16,
+					minDate: 1, 
+					maxDate: "+2d",
+				}
+			);
+			
+			$.timepicker.datetimeRange(
+				Timeslot_3_start,
+				Timeslot_3_end,
+				{
+					minInterval: (2000*60*60), // 1hr
+					dateFormat: 'dd M yy', 
+					//timeFormat: 'HH:mm',
+					//timeFormat: "hh:mm tt",
+					timeFormat: 'HH:mm z',
+					timezoneList: [ 
+									{ value: -300, label: 'Eastern'}, 
+									{ value: -360, label: 'Central' }, 
+									{ value: -420, label: 'Mountain' }, 
+									{ value: -480, label: 'Pacific' } 
+								],
+					/*controlType: 'select',
+					oneLine: true,*/
+					start: {}, // start picker options
+					end: {}, // end picker options	
+					addSliderAccess: true,
+					sliderAccessArgs: { touchonly: false },
+					hourMin: 8,
+					hourMax: 16,
+					minDate: 1, 
+					maxDate: "+2d",
+				}
+			);
+		
+		});
+			
+		</script>
+
+		
+	</body> 
+</html>
