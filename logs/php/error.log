@@ -13,3 +13,7 @@
 [02-Feb-2026 19:57:52 UTC] PHP Warning:  Trying to access array offset on value of type null in /Users/sharris1/Local Sites/devteendrugtest/app/public/wp-content/mu-plugins/wpengine-common/plugin.php on line 764
 [02-Feb-2026 20:10:28 UTC] PHP Warning:  Undefined array key "tox_consult_field_1" in /Users/sharris1/Local Sites/devteendrugtest/app/public/wp-content/themes/Avada-Child-Theme/functions.php on line 389
 [02-Feb-2026 20:10:28 UTC] PHP Warning:  Undefined array key "tox_consult_field_2" in /Users/sharris1/Local Sites/devteendrugtest/app/public/wp-content/themes/Avada-Child-Theme/functions.php on line 389
+[02-Feb-2026 20:17:45 UTC] PHP Warning:  Undefined array key "tox_consult_field_1" in /Users/sharris1/Local Sites/devteendrugtest/app/public/wp-content/themes/Avada-Child-Theme/functions.php on line 389
+[02-Feb-2026 20:17:45 UTC] PHP Warning:  Undefined array key "tox_consult_field_2" in /Users/sharris1/Local Sites/devteendrugtest/app/public/wp-content/themes/Avada-Child-Theme/functions.php on line 389
+[02-Feb-2026 20:21:30 UTC] PHP Warning:  Undefined array key "tox_consult_field_1" in /Users/sharris1/Local Sites/devteendrugtest/app/public/wp-content/themes/Avada-Child-Theme/functions.php on line 389
+[02-Feb-2026 20:21:30 UTC] PHP Warning:  Undefined array key "tox_consult_field_2" in /Users/sharris1/Local Sites/devteendrugtest/app/public/wp-content/themes/Avada-Child-Theme/functions.php on line 389
