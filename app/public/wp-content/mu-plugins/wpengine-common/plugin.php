@@ -760,6 +760,9 @@ class WpeCommon extends WpePlugin_common {
 
 	public function get_error_log_url( $production = true ) {
         	global $wpengine_platform_config;
+        	if ( empty( $wpengine_platform_config['locations']['api1'] ) ) {
+        		return '';
+        	}
         	$method = $production ? 'errors-site' : 'errors-staging-site';
         	return $wpengine_platform_config['locations']['api1'] . "/?method=$method&account_name=" . PWP_NAME . "&wpe_apikey=" . WPE_APIKEY;
 	}
@@ -777,6 +780,9 @@ class WpeCommon extends WpePlugin_common {
 	}
     	public function get_customer_record ( ) {
         	global $wpengine_platform_config;
+        	if ( empty( $wpengine_platform_config['locations']['api1'] ) ) {
+        		return false;
+        	}
         	$url = $wpengine_platform_config['locations']['api1'] . "/?method=customer-record&account_name=" . PWP_NAME . "&wpe_apikey=" . WPE_APIKEY;
 		$http = new WP_Http;
 		$msg  = $http->get( $url );

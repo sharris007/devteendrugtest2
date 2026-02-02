@@ -1,5 +1,15 @@
 # This file was updated by Duplicator on 2026-01-29 20:48:48.
 # See the original_files_ folder for the original source_site_htaccess file.
+# Redirect HTTPS to HTTP for local to avoid ERR_SSL_PROTOCOL_ERROR (server may not speak SSL).
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTPS} on
+RewriteCond %{HTTP_HOST} ^(localhost|127\.0\.0\.1)(:[0-9]+)?$ [NC]
+RewriteRule ^(.*)$ http://%{HTTP_HOST}/$1 [R=301,L]
+RewriteCond %{HTTPS} on
+RewriteCond %{HTTP_HOST} \.local$ [NC]
+RewriteRule ^(.*)$ http://%{HTTP_HOST}/$1 [R=301,L]
+</IfModule>
 # BEGIN WordPress
 <IfModule mod_rewrite.c>
 RewriteEngine On

@@ -24,6 +24,13 @@ define('NONCE_SALT',       'iEyL>k3AMmIU-a`eWSH Z]:k|o}]}{~$B1z.xs-]@).y7^z-R/69
 
 
 # Localized Language Stuff
+define( 'WP_HOME', 'http://localhost:10003' );
+define( 'WP_SITEURL', 'http://localhost:10003' );
+// Force HTTP for local so is_ssl() is false and no links use https (avoids ERR_SSL_PROTOCOL_ERROR).
+if ( strpos( (string) WP_HOME, 'localhost' ) !== false || strpos( (string) WP_HOME, '.local' ) !== false || strpos( (string) WP_HOME, '127.0.0.1' ) !== false ) {
+	$_SERVER['HTTPS'] = 'off';
+}
+$_SERVER['HTTPS'] = 'off';
 
 define( 'WP_CACHE', true );
 
